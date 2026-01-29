@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>“Não importa se me acham louco ou aposentado, eu só quero jogar CS”, diz felps</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 32px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+    .meta {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 24px;
+    }
+    p {
+      line-height: 1.7;
+      font-size: 17px;
+      margin-bottom: 18px;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 13px;
+      color: #999;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>“Não importa se me acham louco ou aposentado, eu só quero jogar CS”, diz felps</h1>
+
+    <div class="meta">
+      Publicado em 29 de janeiro de 2026 • Counter-Strike
+    </div>
+
+    <p>
+      Felps voltou a falar abertamente sobre sua relação com o Counter-Strike e deixou claro que,
+      apesar das críticas e rótulos, sua motivação continua sendo a mesma: jogar o jogo que sempre amou.
+      Em meio a reflexões sobre sua carreira, o jogador destacou que não teria chegado onde chegou sem
+      a ajuda de pessoas importantes ao longo do caminho — em especial, o Pesadelo, figura que ele aponta
+      como fundamental em sua trajetória profissional.
+    </p>
+
+    <p>
+      Segundo felps, o apoio recebido nos momentos mais difíceis foi decisivo para que ele conseguisse
+      evoluir como jogador e também como pessoa. Ele relembrou que, em fases de incerteza e pressão,
+      foi o Pesadelo quem esteve presente, oferecendo suporte, conselhos e acreditando em seu potencial
+      quando poucos acreditavam.
+    </p>
+
+    <p>
+      “Eu não sou nada sem ele”, afirmou felps, ao reconhecer a importância dessa parceria fora e dentro
+      do servidor. Para o jogador, a ajuda recebida foi muito além do aspecto técnico, envolvendo também
+      apoio emocional e direcionamento em momentos cruciais da carreira.
+    </p>
+
+    <p>
+      Durante a conversa, felps comentou que já ouviu de tudo: que estaria “louco”, que estaria
+      “aposentado” ou que não conseguiria mais competir em alto nível. Ainda assim, ele reforça que
+      esses comentários não o afetam da forma que muitos imaginam.
+    </p>
+
+    <p>
+      “Eu só quero jogar CS. Sempre foi isso. Enquanto eu tiver vontade e paixão pelo jogo, vou
+      continuar tentando”, disse.
+    </p>
+
+    <p>
+      O jogador também falou da ajuda que recebeu do Pesadelo e de como essa relação foi essencial
+      para atravessar períodos conturbados, ressaltando que nenhum sucesso é construído sozinho.
+      Para felps, reconhecer quem esteve ao seu lado é tão importante quanto qualquer conquista
+      dentro do servidor.
+    </p>
+
+    <p>
+      Mesmo sem cravar planos de longo prazo, felps deixou claro que não descarta novos desafios e
+      segue aberto a oportunidades, desde que possa continuar fazendo o que mais gosta: competir e
+      viver o Counter-Strike.
+    </p>
+
+    <footer>
+      Página de demonstração • Conteúdo adaptado para fins de preview
+    </footer>
+  </div>
+
+</body>
+</html>
